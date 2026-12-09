@@ -103,7 +103,11 @@ header nav .active {
   color: yellow;
   text-shadow: 0 1px 1px yellow;
 }
+#hero .fa-envelope {
+  color: black;
+}
 #hero .fa-tiktok {
+  color: black;
   text-shadow: 0 1px 1px aquamarine;
 }
 #hero i {
